@@ -1,0 +1,7 @@
+[server]
+port = 8501
+baseUrlPath = "kamini-singh"
+headless = true
+
+[browser]
+gatherUsageStats = false
